@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Búsqueda de Anime</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.png" type="image/png">
+
+</head>
+<body class="body-background-eren">
+  <div class="container">
+    <h1 class="logo-title">
+      <img src="./las-alas-de-la-libertad-2.jpg" alt="Alas de la Libertad" class="logo-icon" />
+      Buscador de Series Anime
+      <img src="./las-alas-de-la-libertad-2 (1).jpg" alt="Alas de la Libertad" class="logo-icon" />
+    </h1>
+
+    <form class="search-box">
+      <input type="text" class="search-input" placeholder="Introduce el título del anime" />
+      <button class="search-button">Buscar</button>
+      <button type="button" class="reset-button">Reset</button>
+    </form>
+
+    <div class="main-content">
+      <!-- Favoritos -->
+      <div class="favorites hidden">
+        <h2>Favoritos</h2>
+        <ul class="favorites-list"></ul>
+        <button class="clear-favorites-button">Borrar todos</button>
+      </div>
+
+      <!-- Resultados -->
+      <div class="results-grid"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
